@@ -21,5 +21,6 @@ jobs:
             Snowstormme/tennisd
             Snowstormme/movie-fountain
             Snowstormme/lotus
+            Snowstormme/lezgi-learn
           theme: both, christmas
           time-zone: Asia/Kuwait
