@@ -8,7 +8,7 @@
       <a href="https://github.com/Snowstormme/tennisd"><img src="https://img.shields.io/badge/Tennisd-0.18.2-2f7a55?style=flat-square&logo=github&logoColor=white" alt="Tennisd 0.18.2"></a><br>
       <a href="https://github.com/Snowstormme/movie-fountain"><img src="https://img.shields.io/badge/Movie%20Fountain-0.9.0-ff5a1f?style=flat-square&logo=github&logoColor=white" alt="Movie Fountain 0.9.0"></a><br>
       <a href="https://github.com/Snowstormme/lotus"><img src="https://img.shields.io/badge/Lotus-0.2.0-d34b5f?style=flat-square&logo=github&logoColor=white" alt="Lotus 0.2.0"></a><br>
-      <a href="https://github.com/Snowstormme/lezgi-learn"><img src="https://img.shields.io/badge/Lezgi%20Learn-0.3.0-c83a22?style=flat-square&logo=github&logoColor=white" alt="Lezgi Learn 0.3.0"></a>
+      <a href="https://github.com/Snowstormme/lezgica"><img src="https://img.shields.io/badge/Lezgica-0.5.0-f04e37?style=flat-square&logo=github&logoColor=white" alt="Lezgica 0.5.0"></a>
     </td>
     <td align="right" valign="middle" width="60%">
       <a href="https://github.com/chromeheartz/merry-gitmas"><img src="./profile-tree.svg" alt="Merry Gitmas contribution tree" width="100%"></a>
@@ -94,24 +94,24 @@ separate utilities.
   <img src="glancecard/lotus-christmas.svg" width="880" alt="Lotus repository at a glance">
 </details>
 
-### 🏔️ Lezgi Learn
+### 🏔️ Lezgica
 
-A mobile-first PWA platform for learning the Lezgi language from Russian using
-native-verified vocabulary and structured lessons. Built as a calm, step-by-step
-learning path for a morphologically rich Caucasian language — from greetings and
-vigesimal numerals to dative subjects, ergative verbs, spaced repetition and a
-strict dictionary-backed translator.
+An interactive educational and AI/NLP ecosystem for learning, preserving, and
+building technology for the Lezgi language. Combines a structured 11-module
+course, a verified dictionary (1,403 lexical words &amp; phrases + 1,003 numerals = 2,406 entries, 100% transcription coverage, 917 usage examples) with a 45-letter phonetic alphabet and
+sound trainer, FSRS spaced repetition, a custom zero-leakage ML translator (4,564 parallel pairs), a
+RAG AI tutor, and a public REST API + MCP server.
 
 <table>
-  <tr><td><strong>Product</strong><br>Section 1 (A1) curriculum with 10 modules, 80 lessons and 480 exercises, interactive 3D mountain course path, textbook-style Course Guidebook &amp; lesson word tables, 100% verified 327-word Lezgi–Russian dictionary, FSRS daily spaced repetition, strict dictionary-only translator, timezone-aware streaks &amp; XP, and learner profile with 12 collectible medals</td><td><strong>Engineering</strong><br>Next.js 15 (App Router) · TypeScript · Tailwind CSS · next-intl · Zod · Vitest · ts-fsrs</td></tr>
-  <tr><td><strong>Platform &amp; Reliability</strong><br>Cloudflare Workers (OpenNext), Supabase Auth &amp; PostgreSQL with RLS, guest cookie persistence, and 40 automated schema, progression &amp; SRS tests</td><td><strong>Experience</strong><br>Synced light &amp; twilight mountain themes, palochka (Ӏ) keyboard normalization, audio pronunciation support, and zero invented translations</td></tr>
+  <tr><td><strong>Product</strong><br>11 modules, 88 lessons &amp; 528 exercises with 11 custom 3D unit emblems, 3D milestone chests and 16 live Caucasian dioramas; structured Lezgi–Russian dictionary (1,403 lexical words &amp; phrases + 1,003 numerals, 222 verbs, 80 adverbs, 917 examples, 100% transcriptions, plurals, clickable synonyms, 74 illustrated animals), 45-letter alphabet &amp; 12 special sounds mini-trainer, Duolingo-style tactile FSRS review cards, Apple/Google split ML translator, 3-mode RAG AI tutor, and learner profile with 12 collectible 3D medals</td><td><strong>Engineering</strong><br>Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS · next-intl · Zod · Vitest · ts-fsrs · Custom IBM Model 1 + InfoNCE ML engine (100+100 zero-leakage benchmark) · Public REST API v1 &amp; MCP Server</td></tr>
+  <tr><td><strong>Platform &amp; Reliability</strong><br>Cloudflare Workers (OpenNext) &amp; Workers AI, Supabase Auth &amp; PostgreSQL with strict RLS / SECURITY DEFINER RPC, Durable Object AI quotas, and 134 automated security, NLP, ML &amp; API tests</td><td><strong>Experience</strong><br>Full responsive desktop &amp; mobile layout (horizontal top nav on desktop, floating draggable capsule on mobile), Classic &amp; Liquid Glass navigation bar switcher, Light &amp; Obsidian Graphite dark themes, palochka (Ӏ) normalization, and zero invented translations</td></tr>
 </table>
 
-<p><a href="https://lezgi-learn.notsnowstorm.workers.dev/">Open Lezgi Learn</a> · <a href="https://github.com/Snowstormme/lezgi-learn">Read the source</a></p>
+<p><a href="https://lezgi-learn.notsnowstorm.workers.dev/">Open Lezgica</a> · <a href="https://github.com/Snowstormme/lezgica">Read the source</a></p>
 
 <p>
-  <a href="https://lezgi-learn.notsnowstorm.workers.dev/"><img src="https://img.shields.io/badge/OPEN%20SITE-c83a22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Lezgi Learn site"></a>
-  <a href="https://github.com/Snowstormme/lezgi-learn"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="View Lezgi Learn repository"></a>
+  <a href="https://lezgi-learn.notsnowstorm.workers.dev/"><img src="https://img.shields.io/badge/OPEN%20SITE-f04e37?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Lezgica site"></a>
+  <a href="https://github.com/Snowstormme/lezgica"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="View Lezgica repository"></a>
 </p>
 
 ## 🧭 Working principles
